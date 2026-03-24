@@ -1,6 +1,3 @@
-# cybersecurity-notes
-Cybersecurity learning and notes
-
 # Cybersecurity Learning
 
 I am a first-year cybersecurity student at the University of Westminster.
